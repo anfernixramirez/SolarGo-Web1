@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="catalogo.xsd">
+  <producto id="SG-01" categoria="Generación">
+    <nombre>Panel Solar Mono 450</nombre><especificacion>450 W pico</especificacion><uso>Techos residenciales</uso><precio>11900</precio>
+  </producto>
+  <producto id="SG-02" categoria="Generación">
+    <nombre>Panel Solar Bifacial 550</nombre><especificacion>550 W pico</especificacion><uso>Techos amplios y estructuras elevadas</uso><precio>15800</precio>
+  </producto>
+  <producto id="SG-03" categoria="Conversión">
+    <nombre>Inversor Híbrido 3K</nombre><especificacion>3 kW de salida</especificacion><uso>Sistemas residenciales con respaldo</uso><precio>48500</precio>
+  </producto>
+  <producto id="SG-04" categoria="Conversión">
+    <nombre>Inversor Híbrido 5K</nombre><especificacion>5 kW de salida</especificacion><uso>Hogares grandes y pequeños negocios</uso><precio>72800</precio>
+  </producto>
+  <producto id="SG-05" categoria="Almacenamiento">
+    <nombre>Batería LiFePO₄ 2.56</nombre><especificacion>2.56 kWh</especificacion><uso>Respaldo de cargas esenciales</uso><precio>54900</precio>
+  </producto>
+  <producto id="SG-06" categoria="Almacenamiento">
+    <nombre>Batería LiFePO₄ 5.12</nombre><especificacion>5.12 kWh</especificacion><uso>Mayor capacidad de respaldo</uso><precio>89900</precio>
+  </producto>
+</catalogo>

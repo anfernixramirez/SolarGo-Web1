@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Texto">
+    <xs:restriction base="xs:token"><xs:minLength value="1"/></xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Categoria">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Generación"/>
+      <xs:enumeration value="Conversión"/>
+      <xs:enumeration value="Almacenamiento"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="producto" minOccurs="6" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nombre" type="Texto"/>
+              <xs:element name="especificacion" type="Texto"/>
+              <xs:element name="uso" type="Texto"/>
+              <xs:element name="precio" type="xs:positiveInteger"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="required"/>
+            <xs:attribute name="categoria" type="Categoria" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

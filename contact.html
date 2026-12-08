@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SolarGo, catálogo académico de equipos de energía solar.">
+  <title>Contacto | SolarGo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="36" height="36">SolarGo</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+<a href="about.html">Nosotros</a>
+<a href="catalog.html">Catálogo</a>
+<a href="contact.html" aria-current="page">Contacto</a>
+    </nav>
+  </div></header>
+  <main class="shell" id="contenido">
+<section class="intro">
+  <p class="eyebrow">Contacto</p>
+  <h1>Hablemos de tu proyecto.</h1>
+  <p class="lead">Cuéntanos qué equipo te interesa y para qué lo necesitas. El formulario demuestra la validación y funciona sin un servicio de envío.</p>
+</section>
+<section class="contact-grid" aria-labelledby="consulta">
+  <form id="contact-form" class="contact-card" method="post">
+    <h2 id="consulta">Tu consulta</h2>
+    <p>Todos los campos son obligatorios.</p>
+    <div class="form-grid">
+      <div class="field"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" autocomplete="name" required minlength="3" maxlength="100" aria-describedby="nombre-error"><small id="nombre-error" class="error"></small></div>
+      <div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" autocomplete="email" required maxlength="254" aria-describedby="correo-error"><small id="correo-error" class="error"></small></div>
+      <div class="field span-two"><label for="interes">Equipo de interés</label><select id="interes" name="interes" required aria-describedby="interes-error"><option value="">Selecciona una opción</option><option>Panel solar</option><option>Inversor</option><option>Batería</option><option>Sistema completo</option></select><small id="interes-error" class="error"></small></div>
+      <div class="field span-two"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="4" required minlength="15" maxlength="1000" aria-describedby="mensaje-ayuda mensaje-error"></textarea><small id="mensaje-ayuda">Mínimo 15 caracteres.</small><small id="mensaje-error" class="error"></small></div>
+    </div>
+    <button id="submit-contact" class="button primary" type="submit" disabled>Validar consulta <span aria-hidden="true">↗</span></button>
+    <p id="form-status" class="status" role="status"></p>
+    <noscript><p>Activa JavaScript para probar la validación de la consulta.</p></noscript>
+  </form>
+  <aside class="contact-aside">
+    <h2>Antes de escribir</h2><p>Si ya encontraste un producto, incluye su código del catálogo para identificar el modelo.</p>
+    <a href="catalog.html">Consultar el catálogo <span aria-hidden="true">↗</span></a>
+  </aside>
+</section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><p><strong>SolarGo</p><a href="contact.html">Contacto <span aria-hidden="true">↗</span></a></div></footer>
+</body>
+</html>
